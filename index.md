@@ -35,4 +35,4 @@ La app no está dirigida a menores de 13 años y no recopila datos personales de
 Si esta política cambia, lo indicaremos en la app y en esta página.
 
 ## Contacto
-Escríbenos abriendo un reporte en https://github.com/Jose78123/inmersion-privacy/issues
+devsito687@gmail.com
